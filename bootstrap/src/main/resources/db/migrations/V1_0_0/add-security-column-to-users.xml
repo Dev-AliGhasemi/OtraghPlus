@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+    <changeSet id="1796568000375-1" author="mrmoshkel">
+        <sql>
+      <![CDATA[
+            ALTER TABLE users
+                ADD COLUMN IF NOT EXISTS enabled BOOLEAN NOT NULL DEFAULT TRUE,
+                ADD COLUMN IF NOT EXISTS locked BOOLEAN NOT NULL DEFAULT FALSE,
+                ADD COLUMN IF NOT EXISTS locked_by BIGINT;
+            ]]>
+    </sql>
+        <rollback>
+            <sql>
+                <![CDATA[
+               ALTER TABLE users
+                    DROP COLUMN IF EXISTS enabled,
+                    DROP COLUMN IF EXISTS locked,
+                    DROP COLUMN IF EXISTS locked_by;
+          ]]>
+            </sql>
+        </rollback>
+    </changeSet>
+</databaseChangeLog>

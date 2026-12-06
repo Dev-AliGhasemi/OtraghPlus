@@ -1,6 +1,5 @@
 package ir.mrmoshkel.bootstrap.security;
 
-import org.apache.kafka.shaded.com.google.protobuf.Option;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.data.domain.AuditorAware;
