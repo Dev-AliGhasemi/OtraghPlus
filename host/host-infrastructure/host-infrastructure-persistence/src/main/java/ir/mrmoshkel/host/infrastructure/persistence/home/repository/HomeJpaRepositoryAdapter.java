@@ -3,7 +3,6 @@ package ir.mrmoshkel.host.infrastructure.persistence.home.repository;
 import ir.mrmoshkel.host.core.domain.home.enumeration.ReserveState;
 import ir.mrmoshkel.host.core.query.home.model.HomeModel;
 import ir.mrmoshkel.host.core.query.home.repository.HomeRepository;
-import ir.mrmoshkel.host.infrastructure.persistence.framework.JpaRepositoryAdapter;
 import ir.mrmoshkel.host.infrastructure.persistence.home.entity.HomeEntity;
 import ir.mrmoshkel.host.infrastructure.persistence.home.mapper.HomeJpaMapper;
 import org.springframework.data.domain.PageRequest;
