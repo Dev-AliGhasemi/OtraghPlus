@@ -1,8 +1,8 @@
 package ir.mrmoshkel.host.infrastructure.persistence.home.entity;
 
-import ir.mrmoshkel.common.infrastructure.framework.BaseJpaEntity;
+import ir.mrmoshkel.common.infrastructure.contract.persistence.BaseJpaEntity;
 import ir.mrmoshkel.host.core.domain.home.enumeration.ReserveState;
-import ir.mrmoshkel.host.infrastructure.persistence.user.entity.UserEntity;
+import ir.mrmoshkel.common.infrastructure.persistence.entity.UserEntity;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -16,7 +16,10 @@ import java.util.UUID;
 @Getter
 @Setter
 @NoArgsConstructor
-public class HomeEntity extends BaseJpaEntity<UUID> implements Persistable<UUID> {
+public class HomeEntity extends BaseJpaEntity implements Persistable<UUID> {
+    @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
+    UUID id;
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "host_id", nullable = false, updatable = false)
     private UserEntity host;

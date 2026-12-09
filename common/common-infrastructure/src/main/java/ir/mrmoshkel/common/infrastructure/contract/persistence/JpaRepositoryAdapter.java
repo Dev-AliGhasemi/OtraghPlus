@@ -1,4 +1,4 @@
-package ir.mrmoshkel.common.infrastructure.framework;
+package ir.mrmoshkel.common.infrastructure.contract.persistence;
 
 import lombok.Getter;
 import org.springframework.data.jpa.repository.JpaRepository;

@@ -1,6 +1,6 @@
-package ir.mrmoshkel.host.infrastructure.persistence.user.entity;
+package ir.mrmoshkel.common.infrastructure.persistence.entity;
 
-import ir.mrmoshkel.common.infrastructure.framework.BaseJpaEntity;
+import ir.mrmoshkel.common.infrastructure.contract.persistence.BaseJpaEntity;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -11,7 +11,10 @@ import lombok.Setter;
 @Getter
 @Setter
 @NoArgsConstructor
-public class UserEntity extends BaseJpaEntity<Long> {
+public class UserEntity extends BaseJpaEntity {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
     @Column(name = "first_name", nullable = false)
     private String firstName;
     @Column(name = "last_name", nullable = false)

@@ -1,8 +1,6 @@
-package ir.mrmoshkel.common.infrastructure.framework;
+package ir.mrmoshkel.common.infrastructure.contract.persistence;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.EntityListeners;
-import jakarta.persistence.MappedSuperclass;
+import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
 import org.springframework.data.annotation.*;
@@ -15,9 +13,7 @@ import java.time.Instant;
 @Setter
 @MappedSuperclass
 @EntityListeners(AuditingEntityListener.class)
-public abstract class BaseJpaEntity<ID> implements Serializable {
-    @Id
-    private ID id;
+public abstract class BaseJpaEntity implements Serializable {
 
     @CreatedDate
     @Column(name = "created_at", nullable = false, updatable = false)

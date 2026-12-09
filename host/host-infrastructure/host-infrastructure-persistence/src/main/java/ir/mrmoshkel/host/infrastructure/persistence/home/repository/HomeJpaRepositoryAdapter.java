@@ -1,5 +1,6 @@
 package ir.mrmoshkel.host.infrastructure.persistence.home.repository;
 
+import ir.mrmoshkel.common.infrastructure.contract.persistence.JpaRepositoryAdapter;
 import ir.mrmoshkel.host.core.domain.home.enumeration.ReserveState;
 import ir.mrmoshkel.host.core.query.home.model.HomeModel;
 import ir.mrmoshkel.host.core.query.home.repository.HomeRepository;
