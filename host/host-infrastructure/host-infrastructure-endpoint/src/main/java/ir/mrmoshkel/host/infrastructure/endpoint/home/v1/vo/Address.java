@@ -1,7 +1,7 @@
 package ir.mrmoshkel.host.infrastructure.endpoint.home.v1.vo;
 
-import ir.mrmoshkel.host.infrastructure.endpoint.validation.OnCreate;
-import ir.mrmoshkel.host.infrastructure.endpoint.validation.OnUpdate;
+import ir.mrmoshkel.common.infrastructure.validation.OnCreate;
+import ir.mrmoshkel.common.infrastructure.validation.OnUpdate;
 import jakarta.validation.constraints.NotBlank;
 
 public record Address(    @NotBlank(groups = {OnCreate.class, OnUpdate.class})

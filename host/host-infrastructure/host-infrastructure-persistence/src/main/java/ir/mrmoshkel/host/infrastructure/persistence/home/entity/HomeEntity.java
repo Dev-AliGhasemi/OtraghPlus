@@ -2,7 +2,7 @@ package ir.mrmoshkel.host.infrastructure.persistence.home.entity;
 
 import ir.mrmoshkel.common.infrastructure.contract.persistence.BaseJpaEntity;
 import ir.mrmoshkel.host.core.domain.home.enumeration.ReserveState;
-import ir.mrmoshkel.common.infrastructure.persistence.entity.UserEntity;
+import ir.mrmoshkel.common.infrastructure.persistence.user.entity.UserEntity;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;

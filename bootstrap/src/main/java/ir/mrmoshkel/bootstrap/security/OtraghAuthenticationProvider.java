@@ -2,6 +2,7 @@ package ir.mrmoshkel.bootstrap.security;
 
 import lombok.RequiredArgsConstructor;
 import org.jspecify.annotations.Nullable;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.security.authentication.*;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.AuthenticationException;
@@ -14,6 +15,7 @@ import org.springframework.stereotype.Component;
 @RequiredArgsConstructor
 public class OtraghAuthenticationProvider implements AuthenticationProvider {
 
+    @Qualifier("otraghUserDetailsService")
     private final UserDetailsService userDetailsService;
     private final PasswordEncoder passwordEncoder;
 

@@ -1,8 +1,8 @@
 package ir.mrmoshkel.host.infrastructure.endpoint.home.v1.dto;
 
 import ir.mrmoshkel.host.infrastructure.endpoint.home.v1.vo.Address;
-import ir.mrmoshkel.host.infrastructure.endpoint.validation.OnCreate;
-import ir.mrmoshkel.host.infrastructure.endpoint.validation.OnUpdate;
+import ir.mrmoshkel.common.infrastructure.validation.OnCreate;
+import ir.mrmoshkel.common.infrastructure.validation.OnUpdate;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;

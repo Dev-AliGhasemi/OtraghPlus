@@ -1,5 +1,6 @@
 package ir.mrmoshkel.bootstrap;
 
+import ir.mrmoshkel.bootstrap.security.SecurityConfig;
 import ir.mrmoshkel.common.infrastructure.config.CommonInfrastructureConfig;
 import ir.mrmoshkel.host.infrastructure.endpoint.config.EndpointConfig;
 import ir.mrmoshkel.host.infrastructure.persistence.config.PersistenceConfig;
@@ -12,6 +13,7 @@ import org.springframework.context.annotation.Import;
         EndpointConfig.class,
         PersistenceConfig.class,
         CommonInfrastructureConfig.class,
+        SecurityConfig.class,
 })
 public class BootstrapApplication {
 
