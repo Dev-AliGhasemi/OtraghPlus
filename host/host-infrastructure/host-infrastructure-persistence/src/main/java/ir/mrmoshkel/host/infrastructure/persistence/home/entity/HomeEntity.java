@@ -19,6 +19,7 @@ import java.util.UUID;
 public class HomeEntity extends BaseJpaEntity implements Persistable<UUID> {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
+    @org.hibernate.validator.constraints.UUID
     UUID id;
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "host_id", nullable = false, updatable = false)
