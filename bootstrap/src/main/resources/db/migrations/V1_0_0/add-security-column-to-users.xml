@@ -13,8 +13,8 @@
                 ADD COLUMN IF NOT EXISTS locked BOOLEAN NOT NULL DEFAULT FALSE,
                 ADD COLUMN IF NOT EXISTS locked_by BIGINT,
                 ADD COLUMN IF NOT EXISTS locked_at BIGINT,
-                ADD COLUMN IF NOT EXISTS `role` VARCHAR(20) NOT NULL DEFAULT 'GUEST',
-                ADD CONSTRAINT check_users_role CHECK (`role` IN ('GUEST','ADMIN','HOST')),
+                ADD COLUMN IF NOT EXISTS role VARCHAR(20) NOT NULL DEFAULT 'GUEST',
+                ADD CONSTRAINT check_users_role CHECK (role IN ('GUEST','ADMIN','HOST')),
                 ADD CONSTRAINT fk_user_locked_by FOREIGN KEY (locked_by) REFERENCES users(id) ON DELETE SET NULL;
             ]]>
     </sql>

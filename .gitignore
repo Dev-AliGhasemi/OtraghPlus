@@ -43,3 +43,4 @@ build/
 *-develop*
 *_develop*
 .env
+/auth-ui/node_modules/

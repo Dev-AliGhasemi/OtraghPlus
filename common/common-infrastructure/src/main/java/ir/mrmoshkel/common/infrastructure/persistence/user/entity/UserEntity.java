@@ -61,6 +61,6 @@ public class UserEntity extends BaseJpaEntity {
     private boolean enabled = true;
     @NotBlank(message = "Role can't be empty")
     @Enumerated(EnumType.STRING)
-    private Role role;
+    private Role role = Role.GUEST;
 
 }

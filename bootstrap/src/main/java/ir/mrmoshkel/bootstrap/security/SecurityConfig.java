@@ -1,7 +1,6 @@
 package ir.mrmoshkel.bootstrap.security;
 
 import lombok.RequiredArgsConstructor;
-import org.springframework.boot.persistence.autoconfigure.EntityScan;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
@@ -18,10 +17,7 @@ import org.springframework.security.web.SecurityFilterChain;
 @EnableWebSecurity
 @RequiredArgsConstructor
 @ComponentScan("ir.mrmoshkel.common.infrastructure.persistence")
-@EnableJpaRepositories(basePackages = "ir.mrmoshkel.common.infrastructure.persistence.repo")
-@EntityScan(
-        basePackages = "ir.mrmoshkel.common.infrastructure.persistence.entity"
-)
+@EnableJpaRepositories(basePackages = "ir.mrmoshkel.common.infrastructure.persistence.user.repo")
 public class SecurityConfig {
 
     private final OtraghAuthenticationProvider authenticationProvider;
